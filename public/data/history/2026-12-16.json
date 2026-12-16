@@ -1,7 +1,7 @@
 {
   "status": {
-    "lastAttempt": "2026-12-16T00:32:21.014Z",
-    "lastSuccess": "2026-12-16T00:32:21.014Z",
+    "lastAttempt": "2026-12-16T15:29:05.461Z",
+    "lastSuccess": "2026-12-16T15:29:05.461Z",
     "result": "pass",
     "notes": []
   },
@@ -11,13 +11,13 @@
       "label": "All contacts in the sandbox",
       "reason": "Everything downloaded from GoHighLevel",
       "removed": 0,
-      "remaining": 520
+      "remaining": 522
     },
     {
       "rule": "A1",
       "label": "Not this agency's",
       "reason": "Belongs to another user of the shared sandbox",
-      "removed": 165,
+      "removed": 167,
       "remaining": 355
     },
     {
