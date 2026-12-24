@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:38:44.583Z",
+  "generatedAt": "2026-12-24T11:42:47.152Z",
   "mode": "clean",
   "stages": [
     "Qualified Opt In",
@@ -973,13 +973,13 @@
         "label": "All contacts in the sandbox",
         "reason": "Everything downloaded from GoHighLevel",
         "removed": 0,
-        "remaining": 536
+        "remaining": 538
       },
       {
         "rule": "A1",
         "label": "Not this agency's",
         "reason": "Belongs to another user of the shared sandbox",
-        "removed": 181,
+        "removed": 183,
         "remaining": 355
       },
       {
@@ -1634,7 +1634,7 @@
         "firstCaught": null
       }
     ],
-    "removedA1Count": 181,
+    "removedA1Count": 183,
     "annotations": {
       "stageStatusMismatch": 2,
       "unknownSource": 0,
@@ -1642,7 +1642,7 @@
       "orphanDeals": 0
     },
     "newSuspiciousCount": 0,
-    "newSince": "2026-12-16"
+    "newSince": "2026-12-17"
   },
   "health": {
     "result": "pass",
