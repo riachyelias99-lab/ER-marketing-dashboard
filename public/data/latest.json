@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T11:16:10.606Z",
+  "generatedAt": "2026-12-28T13:24:41.917Z",
   "mode": "clean",
   "stages": [
     "Qualified Opt In",
@@ -1642,7 +1642,7 @@
       "orphanDeals": 0
     },
     "newSuspiciousCount": 0,
-    "newSince": "2026-12-20"
+    "newSince": "2026-12-21"
   },
   "health": {
     "result": "pass",
